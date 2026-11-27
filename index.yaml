@@ -1,0 +1,13 @@
+# Catalogue des modèles d'agent proposés par Bendu (« Créer depuis un modèle »).
+#
+# Chaque entrée :
+#   nom:         texte simple, sur une ligne, affiché dans la liste de choix
+#   description: une phrase, sur une ligne
+#   url:         adresse git du modèle, un dépôt avec distribution.yaml à sa racine
+#
+# Exemple :
+#   - nom: Prud'hommes
+#     description: Prépare un dossier devant le conseil de prud'hommes.
+#     url: https://github.com/EUTHYNAI/modele-prudhommes.git
+
+modeles: []
